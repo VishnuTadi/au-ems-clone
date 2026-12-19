@@ -20,7 +20,7 @@ export const student = {
   rank: "139",
   religion: "HINDU",
   address: "DL-16, Road no.3, Panorama Hills, Visakhapatnam, 530045.",
-  mobile: "98XXXXXXXX",
+  mobile: "+91 74167 18175",
   email: "bogilokesh777@gmail.com",
   foreignCandidate: "No",
   mark1: "A MOLE ON THE RIGHT CHEEK",
