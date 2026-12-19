@@ -16,7 +16,7 @@ export const student = {
   category: "OC",
   course: "MCA",
   programme: "2 YEAR M.C.A PROGRAMME (2024-2026)",
-  college: "COLLEGE OF ARTS & COMMERCE",
+  college: "IT & CA",
   rank: "139",
   religion: "HINDU",
   address: "DL-16, Road no.3, Panorama Hills, Visakhapatnam, 530045.",
